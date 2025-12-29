@@ -1,0 +1,14 @@
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+settings.local.json
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Backup folders (don't commit actual backups)
+DispatchBackups/
